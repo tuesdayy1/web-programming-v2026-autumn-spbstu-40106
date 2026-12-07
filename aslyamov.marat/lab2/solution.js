@@ -1,5 +1,9 @@
 export function hexToRgb(hex) {
-  if (typeof hex !== 'string' || hex.length !== 7 || !/^#[0-9a-f]{6}$/i.test(hex)) {
+  if (
+    typeof hex !== 'string' ||
+    hex.length !== 7 ||
+    !/^#[0-9a-f]{6}$/i.test(hex)
+  ) {
     throw new TypeError('Ожидается HEX-цвет в формате #RRGGBB');
   }
 
